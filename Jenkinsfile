@@ -12,6 +12,7 @@ pipeline {
                 sh 'git --version'
                 sh 'docker --version'
                 sh 'docker ps'
+                sh 'docker images'
             }
         }
     }
