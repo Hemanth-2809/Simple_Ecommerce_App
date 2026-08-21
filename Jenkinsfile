@@ -13,6 +13,9 @@ pipeline {
                 sh 'docker --version'
                 sh 'docker ps'
                 sh 'docker images'
+                sh 'docker --version'
+                sh 'docker ps'
+                sh 'docker images'
             }
         }
     }
